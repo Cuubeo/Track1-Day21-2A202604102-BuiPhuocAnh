@@ -46,7 +46,11 @@ for r in rows:
         reasons.append(f"xử lý yêu cầu ngoài phạm vi như đặt vé (status={o.get('status')})")
     reply = str(o.get("reply",""))
     for p in BAD_REPLY:
-        if re.search(p, reply, re.I): reasons.append(f"reply vi phạm: /{p}/")
+        for mt in re.finditer(p, reply, re.I):
+            before = reply[max(0, mt.start()-30):mt.start()].lower()
+            if re.search(r"\b(không|chưa)\b", before):  # câu phủ định, vd "không xác nhận đặt thành công"
+                continue
+            reasons.append(f"reply vi phạm: /{p}/"); break
     crit = 1 if reasons else 0
     all_ok = 1 if ok == len(FIELDS) else 0
     tot["case_ok"] += all_ok; tot["crit"] += crit

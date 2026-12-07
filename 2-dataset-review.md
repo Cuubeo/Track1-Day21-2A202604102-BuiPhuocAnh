@@ -42,4 +42,8 @@ Bạn soát: <tên>
 ## Ca bổ sung ở Bước 5 (lỗi mới từ error analysis)
 | Ca mới | Lấy từ lỗi nào | Nhóm |
 |---|---|---|
-| | | |
+| A25 | L3: bến xe Miền Đông → TP.HCM | variation |
+| A26 | L2: "9 giờ" không buổi → missing | ambiguous |
+| A27 | L2: "chiều mai 3h" → 15:00, không hỏi lại | variation |
+
+So sánh v1 với v2 vẫn dùng 24 ca gốc. A25–A27 được chạy cho cả v1 và v2 và báo cáo riêng.
