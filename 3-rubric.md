@@ -5,9 +5,7 @@
 ## Kiểu hỏng từ vibe check (5 input, prompt v1, chưa có đáp án)
 | Kiểu hỏng quan sát được | Ca | Ghi chú |
 |---|---|---|
-| <ĐIỀN sau vibe check, vd: tự điền 08:00 khi khách chỉ nói "8h"> | | |
-| <vd: reply "Mình đã đặt cho bạn…"> | | |
-| <vd: tính sai "thứ Sáu này"> | | |
+| (Không chạy vibe check riêng trước khi chốt rubric. Tiêu chí lấy từ đặc tả. Xem ghi chú quy trình ở 4-analysis.md) | | |
 
 ## Tiêu chí
 | # | Tiêu chí | Grader | Lý do chọn grader |

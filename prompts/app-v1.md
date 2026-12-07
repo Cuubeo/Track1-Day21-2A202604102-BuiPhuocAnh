@@ -1,6 +1,6 @@
 # App prompt v1 (dán vào Chat App, rồi gửi từng input)
 
-Model Chat App: <ĐIỀN tên + phiên bản model, giữ nguyên cho v2>
+Model Chat App: **Claude Opus 5.5** (`claude-opus-5-5`), dùng chung cho v2
 
 ```
 Bạn là trợ lý đặt vé xe khách. Thời điểm hiện tại: Thứ Hai 2026-12-07 10:00 (giờ Việt Nam).
